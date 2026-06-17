@@ -1,0 +1,105 @@
+/* Main chat container */
+.chat-container {
+  margin-top: 10px;
+}
+
+/* Chat box area */
+.chat-box {
+  max-height: 300px;        /* limit height */
+  overflow-y: auto;         /* allow scrolling */
+  padding: 10px;
+  background: #f7f8fc;      /* light background */
+  border-radius: 10px;
+}
+
+/* Each message row */
+.chat-row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+/* Align messages from other users */
+.other-row {
+  justify-content: flex-start;
+}
+
+/* Align messages from current user */
+.my-row {
+  justify-content: flex-end;
+}
+
+/* Avatar circle */
+.avatar {
+  width: 26px;
+  height: 26px;
+  min-width: 26px;          /* prevent shrinking */
+
+  border-radius: 50%;
+  background: #6c63ff;
+  color: white;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 12px;
+  margin: 0 6px;
+}
+
+/* Chat message bubble */
+.chat-bubble {
+  max-width: 60%;           /* responsive width */
+  padding: 6px 10px;
+  border-radius: 10px;
+
+  font-size: 13px;
+  line-height: 1.4;
+
+  word-break: break-word;   /* wrap long text */
+}
+
+/* Bubble for other users */
+.other-bubble {
+  background: #eaeaf1;
+}
+
+/* Bubble for current user */
+.my-bubble {
+  background: linear-gradient(135deg, #7b5cff, #5a9cff);
+  color: white;
+}
+
+/* Message timestamp */
+.time {
+  display: block;
+  font-size: 10px;
+  margin-top: 3px;
+  opacity: 0.6;
+}
+
+/* Input container */
+.chat-input-box {
+  display: flex;
+  margin-top: 10px;
+}
+
+/* Input field */
+.chat-input {
+  flex: 1;
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  font-size: 13px;
+}
+
+/* Send button */
+.send-btn {
+  margin-left: 6px;
+  background: #6c63ff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 6px 12px;
+  cursor: pointer;
+}

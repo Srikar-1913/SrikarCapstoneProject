@@ -1,0 +1,103 @@
+/* MAIN PROFILE PAGE */
+.profile-page {
+  padding: 20px;             /* space around page */
+  background: #f7f8fc;       /* light background */
+}
+
+/* HEADER */
+.profile-header h3 {
+  font-weight: 600;          /* bold heading */
+}
+
+.profile-header p {
+  color: gray;               /* subtitle color */
+}
+
+/* PROFILE CARD */
+.profile-card {
+  display: flex;             /* horizontal layout */
+  align-items: center;
+  background: white;
+  padding: 20px;
+  border-radius: 15px;       /* rounded corners */
+  margin-top: 15px;
+  justify-content: space-between;
+}
+
+/* AVATAR */
+.profile-avatar {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;        /* circular avatar */
+  background: linear-gradient(135deg, #7b5cff, #5a9cff);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 30px;
+}
+
+/* USER INFO SECTION */
+.profile-info {
+  flex: 1;                   /* take remaining space */
+  margin-left: 20px;
+}
+
+/* ROLE BADGE */
+.role-badge {
+  background: #e0d4ff;
+  color: #6c63ff;
+  padding: 3px 8px;
+  border-radius: 5px;
+  margin-left: 10px;
+  font-size: 12px;
+}
+
+/* EDIT BUTTON */
+.edit-btn {
+  border: none;
+  background: #6c63ff;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 8px;
+}
+
+/* STATS GRID */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 4 columns */
+  gap: 15px;
+  margin-top: 20px;
+}
+
+/* EACH STAT BOX */
+.stat {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+/* CONTENT SECTION */
+.profile-content {
+  display: grid;
+  grid-template-columns: 2fr 1fr; /* activity + about */
+  gap: 15px;
+  margin-top: 20px;
+}
+
+/* ACTIVITY + ABOUT BOX */
+.activity, .about {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+/* ACTIVITY LIST */
+.activity ul {
+  padding-left: 15px;
+}
+
+.activity li {
+  margin-bottom: 8px;
+}
